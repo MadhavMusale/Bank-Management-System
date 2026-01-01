@@ -7,7 +7,6 @@ public class Account {
     private AccountType accountType;
     private LocalDateTime createdDate;
     
-    // Constructor
     public Account(String accountNumber, String holderName, double initialBalance, AccountType accountType) {
         this.accountNumber = accountNumber;
         this.holderName = holderName;
@@ -63,4 +62,5 @@ public class Account {
         return String.format("Account[%s] - %s (%s) - Balance: $%.2f", 
                            accountNumber, holderName, accountType, balance);
     }
+
 }
